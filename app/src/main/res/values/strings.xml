@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">Dildo Assistant</string>
+
+    <string name="notification_channel_name">Assistant</string>
+    <string name="notification_channel_description">Статус голосового ассистента</string>
+    <string name="notification_title_listening">Всегда слушаю</string>
+    <string name="notification_title_recognizing">Слушаю команду…</string>
+    <string name="notification_title_generating">Генерирую ответ…</string>
+    <string name="notification_title_speaking">Говорю…</string>
+    <string name="notification_action_stop">Стоп</string>
+    <string name="notification_action_abort">Прервать</string>
+    <string name="notification_action_execute">Выполнить</string>
+    <string name="notification_action_cancel">Отмена</string>
+    <string name="accessibility_description">Выполняет команды, которые вы подтвердили</string>
+    <string name="wake_word_hint">Попробуй сказать «Эй Джарвис»</string>
+    <string name="notification_content_generating">Формирую ответ…</string>
+    <string name="notification_content_listening">Ожидание фразы «Эй Джарвис»</string>
+    <string name="notification_content_recognizing">Распознаю речь…</string>
+    <string name="notification_content_speaking">Озвучиваю ответ…</string>
+
+    <string name="always_listening">Прослушка всегда</string>
+    <string name="history">История</string>
+    <string name="permissions">Права</string>
+    <string name="enable">Включить</string>
+    <string name="status">Статус</string>
+    <string name="permission_record_audio">Запись аудио</string>
+    <string name="permission_notifications">Уведомления</string>
+    <string name="permission_battery">Игнорирование оптимизации батареи</string>
+    <string name="permission_accessibility">Служба доступности</string>
+    <string name="open_settings">Открыть настройки</string>
+    <string name="grant">Дать</string>
+    <string name="history_empty">История пуста</string>
+    <string name="toggle_always_listening">Запуск</string>
+    <string name="battery_optimization_text">Добавьте приложение в исключения оптимизации батареи для стабильного детектора.</string>
+    <string name="accessibility_text">Включите службу доступности, чтобы выполнять подтверждённые действия.</string>
+    <string name="permissions_needed">Нужны разрешения</string>
+
+    <string name="llm_provider_hint">Источник ответов</string>
+    <string name="llm_provider_local">Локальная GGUF</string>
+    <string name="llm_provider_gemini">Gemini 2.5 Flash (облако)</string>
+    <string name="gemini_section_title">Gemini 2.5 Flash</string>
+    <string name="gemini_api_key_label">API-ключ Gemini</string>
+    <string name="gemini_api_key_placeholder">Вставьте ключ, начинающийся с AI...</string>
+    <string name="gemini_key_note">Ключ сохраняется локально и используется автоматически.</string>
+    <string name="voice_preference_note">Голос: мужской офлайн, стараемся избегать Google и робо-голосов.</string>
+    <string name="tts_section_title">Озвучка</string>
+    <string name="tts_engine_system">Системный TTS</string>
+    <string name="tts_engine_piper">Piper «Дмитрий» (офлайн)</string>
+    <string name="piper_download_hint">При первом запуске скачает модель ~70 МБ и сохранит локально.</string>
+</resources>
